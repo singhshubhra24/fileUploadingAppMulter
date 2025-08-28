@@ -1,0 +1,21 @@
+{
+  "name": "fileuploadingappwithmulter",
+  "version": "1.0.0",
+  "description": "A file uploading app build with Express and multer",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": [
+    "express",
+    "multer"
+  ],
+  "author": "shubhra singh",
+  "license": "ISC",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "ejs": "^3.1.10",
+    "express": "^5.1.0",
+    "multer": "^2.0.2"
+  }
+}
